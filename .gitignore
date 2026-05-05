@@ -14,3 +14,6 @@ models/best_model.pkl
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+
+# Numpy processed files
+data/processed/*.npy
