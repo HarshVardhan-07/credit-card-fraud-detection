@@ -1,0 +1,16 @@
+# Environment
+.env
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw data (too large for GitHub)
+data/raw/creditcard.csv
+
+# Saved model (too large)
+models/best_model.pkl
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
